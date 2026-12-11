@@ -52,7 +52,9 @@ const PEOPLE = [
     "photoCredit": {
       "source": "https://duma.gov.ru/multimedia/photo/95781/#slider-95781-95776",
       "record": "https://commons.wikimedia.org/wiki/File:Elvira_Nabiullina_2023.jpg",
-      "author": "Государственная дума"
+      "author": "Государственная дума",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "label": "CC BY 4.0"
     }
   },
   {
@@ -221,7 +223,9 @@ const PEOPLE = [
     "photoCredit": {
       "source": "https://kremlin.ru/catalog/persons/282/events/61643/photos",
       "record": "https://commons.wikimedia.org/wiki/File:Anton_Siluanov_(2019-09-25).jpg",
-      "author": "Пресс-служба Президента России"
+      "author": "Пресс-служба Президента России",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "label": "CC BY 4.0"
     }
   },
   {
@@ -274,7 +278,9 @@ const PEOPLE = [
     "photoCredit": {
       "source": "https://kremlin.ru/events/president/news/53817/photos",
       "record": "https://commons.wikimedia.org/wiki/File:Maxim_Reshetnikov_(2017-02-06)_1.jpg",
-      "author": "Пресс-служба Президента России"
+      "author": "Пресс-служба Президента России",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "label": "CC BY 4.0"
     }
   },
   {
@@ -295,7 +301,9 @@ const PEOPLE = [
     "photoCredit": {
       "source": "https://kremlin.ru/catalog/persons/495/biography",
       "record": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC_%D0%9E%D1%80%D0%B5%D1%88%D0%BA%D0%B8%D0%BD_(cropped).jpg",
-      "author": "Пресс-служба Президента России"
+      "author": "Пресс-служба Президента России",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "label": "CC BY 4.0"
     }
   },
   {
@@ -312,7 +320,14 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://asros.ru/events/forum-2026/program/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://duma.gov.ru/multimedia/photo/26555/",
+      "record": "https://commons.wikimedia.org/wiki/File:Anatoly_Aksakov_2018.jpg",
+      "author": "Государственная дума",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "label": "CC BY 4.0"
+    }
   },
   {
     "id": "zhuravlev",
@@ -364,7 +379,9 @@ const PEOPLE = [
     "photoCredit": {
       "source": "https://kremlin.ru/events/president/news/64545/photos",
       "record": "https://commons.wikimedia.org/wiki/File:German_Gref_in_December_2020.png",
-      "author": "Пресс-служба Президента России"
+      "author": "Пресс-служба Президента России",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "label": "CC BY 4.0"
     }
   },
   {
@@ -397,7 +414,14 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.sberbank.ru/ru/sberpress/all/article?blockID=1303&lang=ru&newsID=9d165ac9-a4e2-47d8-88e2-22abb9ce003d&regionID=66&type=NEWS",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://commons.wikimedia.org/wiki/File:Alexander_Vedyakhin.jpg",
+      "record": "https://commons.wikimedia.org/wiki/File:Alexander_Vedyakhin.jpg",
+      "author": "Vesan99",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "label": "CC BY-SA 4.0"
+    }
   },
   {
     "id": "skvortsov",
@@ -435,7 +459,9 @@ const PEOPLE = [
     "photoCredit": {
       "source": "https://state.kremlin.ru/administration/17070",
       "record": "https://commons.wikimedia.org/wiki/File:Andrei_Kostin_2012.jpeg",
-      "author": "Пресс-служба Президента России"
+      "author": "Пресс-служба Президента России",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "label": "CC BY 4.0"
     }
   },
   {
@@ -486,7 +512,14 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://alfabank.ru/corporate/alfasummit/moscow/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://alfabank.ru/corporate/alfasummit/moscow/",
+      "record": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%92%D0%B5%D1%80%D1%85%D0%BE%D1%88%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9.jpg",
+      "author": "Фотограф Альфа-Банка",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "label": "CC BY-SA 3.0"
+    }
   },
   {
     "id": "orlova",
@@ -600,7 +633,14 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://interros.ru/press/releases/interros-priobretaet-dolyu-v-gruppe-tinkoff/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://kremlin.ru/eng/events/photos/2003/02/10_163519.shtml",
+      "record": "https://commons.wikimedia.org/wiki/File:Vladimir_Potanin.jpg",
+      "author": "Пресс-служба Президента России",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "label": "CC BY 4.0"
+    }
   },
   {
     "id": "markelov",
@@ -632,7 +672,14 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://kit.rwb.ru/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://commons.wikimedia.org/wiki/File:Ким_Татьяна_Владимировна.jpg",
+      "record": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D0%BC_%D0%A2%D0%B0%D1%82%D1%8C%D1%8F%D0%BD%D0%B0_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%BD%D0%B0.jpg",
+      "author": "РосБизнесКонсалтинг",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "label": "CC0 1.0"
+    }
   },
   {
     "id": "ovasapyan",
@@ -942,7 +989,14 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.hse.ru/org/persons/3978915/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.government.ru/media/2008/12/9/10667/photolenta_big_photo.jpeg",
+      "record": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%8C%D1%8E%D0%B3%D0%B8%D0%BD_%D0%9E%D0%BB%D0%B5%D0%B3_%D0%92%D1%8F%D1%87%D0%B5%D1%81%D0%BB%D0%B0%D0%B2%D0%BE%D0%B2%D0%B8%D1%87.jpg",
+      "author": "Правительство России",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "label": "CC BY 4.0"
+    }
   },
   {
     "id": "donets",
@@ -1006,7 +1060,14 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://svop.ru/about/sostav-soveta/chleny-soveta-yu/yurgens-igor-yurevich/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://kremlin.ru/events/president/news/59374",
+      "record": "https://commons.wikimedia.org/wiki/File:%D0%98._%D0%AE._%D0%AE%D1%80%D0%B3%D0%B5%D0%BD%D1%81_%D0%B8_%D0%95._%D0%93._%D0%AF%D1%81%D0%B8%D0%BD_2018.png",
+      "author": "Пресс-служба Президента России",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "label": "CC BY 4.0"
+    }
   },
   {
     "id": "tsikalyuk",
@@ -1204,7 +1265,14 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://dissovet.msu.ru/dissovet-member/922",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.youtube.com/watch?v=dkEMcHJJhKY",
+      "record": "https://commons.wikimedia.org/wiki/File:Natalia_Zubarevitch_2022.jpg",
+      "author": "Forbes",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "label": "CC BY 3.0"
+    }
   }
 ];
 
@@ -2275,7 +2343,15 @@ const REAL_PHOTOS = {
   "nabiullina": "portraits/nabiullina.jpg",
   "oreshkin": "portraits/oreshkin.jpg",
   "reshetnikov": "portraits/reshetnikov.jpg",
-  "siluanov": "portraits/siluanov.jpg"
+  "siluanov": "portraits/siluanov.jpg",
+  "aksakov": "portraits/aksakov.jpg",
+  "potanin": "portraits/potanin.jpg",
+  "vyugin": "portraits/vyugin.jpg",
+  "yurgens": "portraits/yurgens.jpg",
+  "verkhoshinsky": "portraits/verkhoshinsky.jpg",
+  "vedyakhin": "portraits/vedyakhin.jpg",
+  "zubarevich": "portraits/zubarevich.jpg",
+  "kim": "portraits/kim.jpg"
 };
 const loadedPhotos = new Map();
 let photosReadyCount = 0;
@@ -3137,6 +3213,7 @@ function renderPersonSheet(person) {
     evidence.textContent = person.roleAudit;
   }
   bio.append(evidence);
+  bio.append(Object.assign(document.createElement('a'), {href: 'people/' + person.id.replaceAll('_', '-') + '/', textContent: 'Страница участника'}));
   body.append(bio);
   if (person.photoCredit) {
     const credit = document.createElement('p');
@@ -3145,8 +3222,8 @@ function renderPersonSheet(person) {
     origin.href = person.photoCredit.source;
     origin.textContent = person.photoCredit.author;
     const license = document.createElement('a');
-    license.href = 'https://creativecommons.org/licenses/by/4.0/';
-    license.textContent = 'CC BY 4.0';
+    license.href = person.photoCredit.license;
+    license.textContent = person.photoCredit.label;
     credit.append('Фото · ', origin, ' · ', license, ' · кадрировано');
     body.append(credit);
   }
