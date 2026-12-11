@@ -71,7 +71,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://cbr.ru/about_br/bankstructute/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.cbr.ru/about_br/bankstructute/zabotkinab/",
+      "record": "https://www.cbr.ru/about_br/bankstructute/zabotkinab/",
+      "author": "Банк России"
+    }
   },
   {
     "id": "chistyukhin",
@@ -87,7 +92,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://cbr.ru/about_br/dir",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.cbr.ru/about_br/chistyukhinvv/",
+      "record": "https://www.cbr.ru/about_br/chistyukhinvv/",
+      "author": "Банк России"
+    }
   },
   {
     "id": "polyakova",
@@ -103,7 +113,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://cbr.ru/about_br/bankstructute/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.cbr.ru/about_br/polyakovaov/",
+      "record": "https://www.cbr.ru/about_br/polyakovaov/",
+      "author": "Банк России"
+    }
   },
   {
     "id": "danilova",
@@ -119,7 +134,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://cbr.ru/about_br/dir",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.cbr.ru/about_br/bankstructute/dfs/danilovaeo/",
+      "record": "https://www.cbr.ru/about_br/bankstructute/dfs/danilovaeo/",
+      "author": "Банк России"
+    }
   },
   {
     "id": "danilov_cb",
@@ -135,7 +155,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://cbr.ru/about_br/bankstructute/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.cbr.ru/about_br/bankstructute/dbra/danilovas/",
+      "record": "https://www.cbr.ru/about_br/bankstructute/dbra/danilovas/",
+      "author": "Банк России"
+    }
   },
   {
     "id": "mamuta",
@@ -153,7 +178,12 @@ const PEOPLE = [
       "Назначен заместителем председателя Банка России с 10 июня 2026 года. Входит в Совет директоров. Курирует защиту прав потребителей и финансовую доступность."
     ],
     "roleSource": "https://www.cbr.ru/about_br/mamutamv/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.cbr.ru/about_br/mamutamv/",
+      "record": "https://www.cbr.ru/about_br/mamutamv/",
+      "author": "Банк России"
+    }
   },
   {
     "id": "kahrumanova",
@@ -169,7 +199,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://cbr.ru/about_br/bankstructute/kakhrumanovazn/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://cbr.ru/about_br/bankstructute/kakhrumanovazn/",
+      "record": "https://cbr.ru/about_br/bankstructute/kakhrumanovazn/",
+      "author": "Банк России"
+    }
   },
   {
     "id": "tremasov",
@@ -185,7 +220,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://cdn.forumvostok.ru/upload/docs/2026/programme/%D0%92%D0%AD%D0%A426_%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9.pdf#page=15",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://events.vedomosti.ru/speakers/tremasov-kirill-11787",
+      "record": "https://events.vedomosti.ru/speakers/tremasov-kirill-11787",
+      "author": "Ведомости. Конференции"
+    }
   },
   {
     "id": "skorobogatova",
@@ -203,7 +243,12 @@ const PEOPLE = [
       "Ушла с поста первого заместителя председателя Банка России в декабре 2024 года. В марте 2025 года набсовет ВТБ утвердил её на должность первого заместителя президента — председателя правления."
     ],
     "roleSource": "https://www.interfax.ru/business/1013029",
-    "roleAudit": "Исторический срез или уточнённая формулировка"
+    "roleAudit": "Исторический срез или уточнённая формулировка",
+    "photoCredit": {
+      "source": "https://www.rbc.ru/rbcfreenews/67d010269a7947d999960ca7",
+      "record": "https://www.rbc.ru/rbcfreenews/67d010269a7947d999960ca7",
+      "author": "РБК"
+    }
   },
   {
     "id": "siluanov",
@@ -242,7 +287,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.moex.com/n99547?nt=106",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://events.vedomosti.ru/speakers/moiseev-aleksei-545",
+      "record": "https://events.vedomosti.ru/speakers/moiseev-aleksei-545",
+      "author": "Ведомости. Конференции"
+    }
   },
   {
     "id": "chebeskov",
@@ -258,7 +308,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.napf.ru/news/napf_news_market/obshchee-sobranie-chlenov-sro-napf/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://iclrc.ru/ru/experts/416",
+      "record": "https://iclrc.ru/ru/experts/416",
+      "author": "Международный центр правовой экспертизы"
+    }
   },
   {
     "id": "reshetnikov",
@@ -343,7 +398,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://ifcongress.ru/news/60",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://senatinform.ru/news/sovet_po_razvitiyu_tsifrovoy_ekonomiki_pri_sf_vozglavil_nikolay_zhuravlyev/",
+      "record": "https://senatinform.ru/news/sovet_po_razvitiyu_tsifrovoy_ekonomiki_pri_sf_vozglavil_nikolay_zhuravlyev/",
+      "author": "СенатИнформ"
+    }
   },
   {
     "id": "shuvalov",
@@ -359,7 +419,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.veb.ru/enciklopediya/rukovodstvo/igor-shuvalov/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.vedomosti.ru/person/1225533-shuvalov-igor",
+      "record": "https://www.vedomosti.ru/person/1225533-shuvalov-igor",
+      "author": "Ведомости"
+    }
   },
   {
     "id": "gref",
@@ -398,7 +463,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.bfm.ru/special/pmef-2026/spage/609009",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.raexpert.ru/database/person/tsarev_kirill_aleksandrovich/",
+      "record": "https://www.raexpert.ru/database/person/tsarev_kirill_aleksandrovich/",
+      "author": "Эксперт РА"
+    }
   },
   {
     "id": "vedyakhin",
@@ -437,7 +507,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=c36443a2-8ec2-4e24-b559-920bae9177e9&regionID=77&type=NEWS",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://bosfera.ru/dossier/tarasskvortsov18220",
+      "record": "https://bosfera.ru/dossier/tarasskvortsov18220",
+      "author": "Банковское обозрение"
+    }
   },
   {
     "id": "kostin",
@@ -478,7 +553,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.vtb.ru/about/bank/strategy/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://bosfera.ru/dossier/dmitriy-pyanov",
+      "record": "https://bosfera.ru/dossier/dmitriy-pyanov",
+      "author": "Банковское обозрение"
+    }
   },
   {
     "id": "kulik",
@@ -496,7 +576,12 @@ const PEOPLE = [
       "Курировал технологическое направление ВТБ до июня 2026 года. Ранее был заместителем председателя правления Сбербанка."
     ],
     "roleSource": "https://www.interfax.ru/business/1095983",
-    "roleAudit": "Исторический срез или уточнённая формулировка"
+    "roleAudit": "Исторический срез или уточнённая формулировка",
+    "photoCredit": {
+      "source": "https://www.rbc.ru/finances/15/06/2026/6a2fe42a9a79470ab7a33a73",
+      "record": "https://www.rbc.ru/finances/15/06/2026/6a2fe42a9a79470ab7a33a73",
+      "author": "РБК"
+    }
   },
   {
     "id": "verkhoshinsky",
@@ -535,7 +620,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://alfabank.ru/corporate/alfasummit/moscow/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://events.vedomosti.ru/speakers/orlova-nataliya-330",
+      "record": "https://events.vedomosti.ru/speakers/orlova-nataliya-330",
+      "author": "Ведомости. Конференции"
+    }
   },
   {
     "id": "gusev",
@@ -551,7 +641,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://prod-api.sovcombank.ru/finance-report/index?id=168#page=5",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://whoiswho.dp.ru/cart/person/1937408",
+      "record": "https://whoiswho.dp.ru/cart/person/1937408",
+      "author": "Деловой Петербург"
+    }
   },
   {
     "id": "khotimsky",
@@ -567,7 +662,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://sovcombank.ru/articles/novosti-kompanii/na-forume-tehnologii-dobra-obsudili-sistemnuyu-podderzhku-regionalnih-nko",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://events.vedomosti.ru/speakers/hotimskii-sergei-4416",
+      "record": "https://events.vedomosti.ru/speakers/hotimskii-sergei-4416",
+      "author": "Ведомости. Конференции"
+    }
   },
   {
     "id": "fradkov",
@@ -583,7 +683,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.psbank.ru/bank/corporategovernance/board",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://events.vedomosti.ru/speakers/fradkov-petr-6729",
+      "record": "https://events.vedomosti.ru/speakers/fradkov-petr-6729",
+      "author": "Ведомости. Конференции"
+    }
   },
   {
     "id": "shavelev",
@@ -599,7 +704,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.moex.com/n100690?nt=106",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://alexeyshchavelev.ru/",
+      "record": "https://alexeyshchavelev.ru/",
+      "author": "Алексей Щавелев"
+    }
   },
   {
     "id": "bliznyuk",
@@ -617,7 +727,12 @@ const PEOPLE = [
       "В 2026 году выступал как президент группы «Т-Технологии». В декабре 2024 года участвовал в дне открытых дверей Центрального университета вместе с Константином Маркеловым."
     ],
     "roleSource": "https://t-j.ru/spec-20-let/",
-    "roleAudit": "Исторический срез или уточнённая формулировка"
+    "roleAudit": "Исторический срез или уточнённая формулировка",
+    "photoCredit": {
+      "source": "https://events.vedomosti.ru/speakers/bliznuk-stanislav-1245",
+      "record": "https://events.vedomosti.ru/speakers/bliznuk-stanislav-1245",
+      "author": "Ведомости. Конференции"
+    }
   },
   {
     "id": "potanin",
@@ -656,7 +771,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.cnews.ru/news/line/2026-10-07_proshche_nekuda_t-bank_predstavlyaet",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://cu.ru/accelerator",
+      "record": "https://cu.ru/accelerator",
+      "author": "Центральный университет"
+    }
   },
   {
     "id": "kim",
@@ -695,7 +815,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://corp.ozon.ru/ru/sth/ozon-zapustil-investitsionnoe-napravlenie-biznesa-30599896",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.hse.ru/success/ovasapyan/",
+      "record": "https://www.hse.ru/success/ovasapyan/",
+      "author": "НИУ ВШЭ"
+    }
   },
   {
     "id": "dubynin",
@@ -713,7 +838,12 @@ const PEOPLE = [
       "Возглавляет НСПК. Компания является оператором системы «Мир» и обеспечивает операционную обработку и платёжный клиринг СБП."
     ],
     "roleSource": "https://nspk.ru/about/contacts/requisites",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.rbc.ru/finances/30/05/2024/665831e99a794777557c8fa0",
+      "record": "https://www.rbc.ru/finances/30/05/2024/665831e99a794777557c8fa0",
+      "author": "РБК"
+    }
   },
   {
     "id": "komlev",
@@ -731,7 +861,12 @@ const PEOPLE = [
       "Возглавлял НСПК с 2014 года до конца 2023 года. За это время компания запустила платёжную систему «Мир»."
     ],
     "roleSource": "https://www.rbc.ru/finances/24/07/2026/6a61fda59a7947af78bc05b0",
-    "roleAudit": "Исторический срез или уточнённая формулировка"
+    "roleAudit": "Исторический срез или уточнённая формулировка",
+    "photoCredit": {
+      "source": "https://events.vedomosti.ru/speakers/komlev-vladimir-1029",
+      "record": "https://events.vedomosti.ru/speakers/komlev-vladimir-1029",
+      "author": "Ведомости. Конференции"
+    }
   },
   {
     "id": "tolmachev",
@@ -747,7 +882,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.moex.com/n106434?nt=107",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://max.ru/moex/AaIcxQCDa9o",
+      "record": "https://max.ru/moex/AaIcxQCDa9o",
+      "author": "Московская биржа"
+    }
   },
   {
     "id": "shvetsov",
@@ -763,7 +903,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.moex.com/n99547?nt=106",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://iclrc.ru/ru/experts/271",
+      "record": "https://iclrc.ru/ru/experts/271",
+      "author": "Международный центр правовой экспертизы"
+    }
   },
   {
     "id": "zhidkov",
@@ -779,7 +924,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.moex.com/n76013?nt=106",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://bosfera.ru/dossier/viktor-zhidkov",
+      "record": "https://bosfera.ru/dossier/viktor-zhidkov",
+      "author": "Банковское обозрение"
+    }
   },
   {
     "id": "alutin",
@@ -797,7 +947,12 @@ const PEOPLE = [
       "Развивает розничный бизнес и электронные платформы Мосбиржи. В 2026 году представлял биржу при подписании соглашений с ПСБ о сервисах Финуслуг и с «Салютом для бизнеса» об ИИ-аналитике."
     ],
     "roleSource": "https://www.moex.com/n106434?nt=107",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://events.vedomosti.ru/speakers/alutin-igor-11972",
+      "record": "https://events.vedomosti.ru/speakers/alutin-igor-11972",
+      "author": "Ведомости. Конференции"
+    }
   },
   {
     "id": "blokhin",
@@ -813,7 +968,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.moex.com/n99547?nt=106",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://bosfera.ru/dossier/borisblokhin19699",
+      "record": "https://bosfera.ru/dossier/borisblokhin19699",
+      "author": "Банковское обозрение"
+    }
   },
   {
     "id": "krekoten",
@@ -829,7 +989,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.moex.com/n93367",
-    "roleAudit": "Исторический срез или уточнённая формулировка"
+    "roleAudit": "Исторический срез или уточнённая формулировка",
+    "photoCredit": {
+      "source": "https://bosfera.ru/press-release/vladimir-krekoten-stanet-upravlyayushchim-direktorom-mosbirzhi",
+      "record": "https://bosfera.ru/press-release/vladimir-krekoten-stanet-upravlyayushchim-direktorom-mosbirzhi",
+      "author": "Банковское обозрение"
+    }
   },
   {
     "id": "denisov",
@@ -845,7 +1010,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.moex.com/n73609?nt=106",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.vedomosti.ru/finance/characters/2019/10/14/813691-denisov",
+      "record": "https://www.vedomosti.ru/finance/characters/2019/10/14/813691-denisov",
+      "author": "Ведомости"
+    }
   },
   {
     "id": "timofeev",
@@ -861,7 +1031,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://naufor.ru/tree.asp?n=13275",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://naufor.ru/tree.asp?n=13275",
+      "record": "https://naufor.ru/tree.asp?n=13275",
+      "author": "НАУФОР"
+    }
   },
   {
     "id": "mikhasenko",
@@ -877,7 +1052,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://events.vedomosti.ru/speakers/mihasenko-oleg-37493",
-    "roleAudit": "Исторический срез или уточнённая формулировка"
+    "roleAudit": "Исторический срез или уточнённая формулировка",
+    "photoCredit": {
+      "source": "https://events.vedomosti.ru/speakers/mihasenko-oleg-37493",
+      "record": "https://events.vedomosti.ru/speakers/mihasenko-oleg-37493",
+      "author": "Ведомости. Конференции"
+    }
   },
   {
     "id": "kochetkov",
@@ -893,7 +1073,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://broker.finam.ru/landing/agent/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://events.vedomosti.ru/speakers/kochetkov-vladislav-5789",
+      "record": "https://events.vedomosti.ru/speakers/kochetkov-vladislav-5789",
+      "author": "Ведомости. Конференции"
+    }
   },
   {
     "id": "kabakov",
@@ -909,7 +1094,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.finam.ru/authors/2507/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.cfo-russia.ru/meropriyatiya/speakers/24418/",
+      "record": "https://www.cfo-russia.ru/meropriyatiya/speakers/24418/",
+      "author": "CFO Russia"
+    }
   },
   {
     "id": "zvezdochkin",
@@ -925,7 +1115,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.aton.ru/info-disclosure/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://events.vedomosti.ru/speakers/zvezdochkin-andrei-6561",
+      "record": "https://events.vedomosti.ru/speakers/zvezdochkin-andrei-6561",
+      "author": "Ведомости. Конференции"
+    }
   },
   {
     "id": "illarionov",
@@ -941,7 +1136,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://events.vedomosti.ru/speakers/illarionov-vasilii-5513",
-    "roleAudit": "Историческая должность"
+    "roleAudit": "Историческая должность",
+    "photoCredit": {
+      "source": "https://events.vedomosti.ru/speakers/illarionov-vasilii-5513",
+      "record": "https://events.vedomosti.ru/speakers/illarionov-vasilii-5513",
+      "author": "Ведомости. Конференции"
+    }
   },
   {
     "id": "kogan",
@@ -957,7 +1157,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://bitkogan.com/about/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.mn.ru/columnists/evgenij-kogan",
+      "record": "https://www.mn.ru/columnists/evgenij-kogan",
+      "author": "Московские новости"
+    }
   },
   {
     "id": "smirnova",
@@ -973,7 +1178,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://nomadenthusiasm.com/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://eksmo.ru/authors/smirnova-natalya-yurevna-ID14128/",
+      "record": "https://eksmo.ru/authors/smirnova-natalya-yurevna-ID14128/",
+      "author": "Эксмо"
+    }
   },
   {
     "id": "vyugin",
@@ -1012,7 +1222,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.tbank.ru/invest/research/strategy/2026/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.cfo-russia.ru/meropriyatiya/speakers/83650/",
+      "record": "https://www.cfo-russia.ru/meropriyatiya/speakers/83650/",
+      "author": "CFO Russia"
+    }
   },
   {
     "id": "polevoy",
@@ -1028,7 +1243,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://astra-am.ru/strategy/rus-shares/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.astra-am.ru/team/",
+      "record": "https://www.astra-am.ru/team/",
+      "author": "Астра Управление Активами"
+    }
   },
   {
     "id": "ufimtsev",
@@ -1044,7 +1264,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://quiz.raexpert.ru/database/person/ufimcev_evgeniy/articles/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://quiz.raexpert.ru/database/person/ufimcev_evgeniy/articles/",
+      "record": "https://quiz.raexpert.ru/database/person/ufimcev_evgeniy/articles/",
+      "author": "Эксперт РА"
+    }
   },
   {
     "id": "yurgens",
@@ -1083,7 +1308,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://history.vsk.ru/1992/",
-    "roleAudit": "Исторический срез или уточнённая формулировка"
+    "roleAudit": "Исторический срез или уточнённая формулировка",
+    "photoCredit": {
+      "source": "https://events.vedomosti.ru/speakers/tsikalyuk-sergei-783",
+      "record": "https://events.vedomosti.ru/speakers/tsikalyuk-sergei-783",
+      "author": "Ведомости. Конференции"
+    }
   },
   {
     "id": "belyakov",
@@ -1101,7 +1331,12 @@ const PEOPLE = [
       "Президент НАПФ. Обсуждал роль пенсионных фондов в экономике на Чебоксарском экономическом форуме в июне 2026 года. Ранее работал заместителем министра экономического развития."
     ],
     "roleSource": "https://www.napf.ru/association/govering/president/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://events.vedomosti.ru/speakers/belyakov-sergei-11290",
+      "record": "https://events.vedomosti.ru/speakers/belyakov-sergei-11290",
+      "author": "Ведомости. Конференции"
+    }
   },
   {
     "id": "zaretsky",
@@ -1119,7 +1354,12 @@ const PEOPLE = [
       "Возглавлял СберНПФ с 2019 года до апреля 2025 года. В январе 2024 года фонд запустил программу долгосрочных сбережений. После ухода Зарецкого фонд возглавила Ольга Изюмова."
     ],
     "roleSource": "https://npfsberbanka.ru/news/61331",
-    "roleAudit": "Исторический срез или уточнённая формулировка"
+    "roleAudit": "Исторический срез или уточнённая формулировка",
+    "photoCredit": {
+      "source": "https://bosfera.ru/dossier/aleksandr-zareckiy",
+      "record": "https://bosfera.ru/dossier/aleksandr-zareckiy",
+      "author": "Банковское обозрение"
+    }
   },
   {
     "id": "vesterovsky",
@@ -1137,7 +1377,12 @@ const PEOPLE = [
       "Руководит блоком «Управление благосостоянием» Сбербанка. В феврале 2023 года ушёл с поста заместителя председателя Банка России."
     ],
     "roleSource": "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=2eac0f59-9468-4d3d-800d-8ddf58a9be12&regionID=77&type=NEWS",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.vedomosti.ru/partner/characters/2025/12/24/1165949-ruslan-vesterovskii",
+      "record": "https://www.vedomosti.ru/partner/characters/2025/12/24/1165949-ruslan-vesterovskii",
+      "author": "Ведомости"
+    }
   },
   {
     "id": "gusakov",
@@ -1153,7 +1398,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.acra-ratings.ru/company/contacts/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://asros.ru/events/banking-conference-2024/program/",
+      "record": "https://asros.ru/events/banking-conference-2024/program/",
+      "author": "Ассоциация банков России"
+    }
   },
   {
     "id": "chekurova",
@@ -1169,7 +1419,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.raexpert.ru/database/person/chekurova_marina_viktorovna/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.raexpert.ru/database/person/chekurova_marina_viktorovna/",
+      "record": "https://www.raexpert.ru/database/person/chekurova_marina_viktorovna/",
+      "author": "Эксперт РА"
+    }
   },
   {
     "id": "tabakh",
@@ -1185,7 +1440,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.raexpert.ru/database/person/chekurova_marina_viktorovna/",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://events.vedomosti.ru/speakers/tabah-anton-3553",
+      "record": "https://events.vedomosti.ru/speakers/tabah-anton-3553",
+      "author": "Ведомости. Конференции"
+    }
   },
   {
     "id": "gribanov",
@@ -1201,7 +1461,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://frankrg.com/invest2026",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://gribanov.com/frank-rg",
+      "record": "https://gribanov.com/frank-rg",
+      "author": "Юрий Грибанов"
+    }
   },
   {
     "id": "tokarev",
@@ -1217,7 +1482,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://presscentr.rbc.ru/tpost/hscx27a6p1-razvitie-neirosetei-blago-pri-otvetstven",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://vneshtorg.rbc.ru/",
+      "record": "https://vneshtorg.rbc.ru/",
+      "author": "РБК"
+    }
   },
   {
     "id": "tikhonova",
@@ -1233,7 +1503,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.rbc.ru/society/02/12/2026/6b05b46f82f2a6301539d26e",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.rbc.ru/authors/6a031a1b9a79476b0fc3eb3a",
+      "record": "https://www.rbc.ru/authors/6a031a1b9a79476b0fc3eb3a",
+      "author": "РБК"
+    }
   },
   {
     "id": "shibanov",
@@ -1249,7 +1524,12 @@ const PEOPLE = [
     "aliases": "",
     "bio": [],
     "roleSource": "https://www.nes.ru/about/profiles/faculty/lecturers/shibanov-oleg",
-    "roleAudit": "Источник указан"
+    "roleAudit": "Источник указан",
+    "photoCredit": {
+      "source": "https://www.rbc.ru/radio/22/12/2025/694995469a7947cedf9508e3",
+      "record": "https://www.rbc.ru/radio/22/12/2025/694995469a7947cedf9508e3",
+      "author": "РБК"
+    }
   },
   {
     "id": "zubarevich",
@@ -2351,7 +2631,63 @@ const REAL_PHOTOS = {
   "verkhoshinsky": "portraits/verkhoshinsky.jpg",
   "vedyakhin": "portraits/vedyakhin.jpg",
   "zubarevich": "portraits/zubarevich.jpg",
-  "kim": "portraits/kim.jpg"
+  "kim": "portraits/kim.jpg",
+  "zabotkin": "portraits/zabotkin.jpg",
+  "chistyukhin": "portraits/chistyukhin.jpg",
+  "polyakova": "portraits/polyakova.jpg",
+  "danilova": "portraits/danilova.jpg",
+  "danilov_cb": "portraits/danilov_cb.jpg",
+  "mamuta": "portraits/mamuta.jpg",
+  "kahrumanova": "portraits/kahrumanova.jpg",
+  "tremasov": "portraits/tremasov.jpg",
+  "skorobogatova": "portraits/skorobogatova.jpg",
+  "moiseev": "portraits/moiseev.jpg",
+  "chebeskov": "portraits/chebeskov.jpg",
+  "zhuravlev": "portraits/zhuravlev.jpg",
+  "shuvalov": "portraits/shuvalov.jpg",
+  "tsarev": "portraits/tsarev.jpg",
+  "skvortsov": "portraits/skvortsov.jpg",
+  "pyanov": "portraits/pyanov.jpg",
+  "kulik": "portraits/kulik.jpg",
+  "orlova": "portraits/orlova.jpg",
+  "gusev": "portraits/gusev.jpg",
+  "khotimsky": "portraits/khotimsky.jpg",
+  "fradkov": "portraits/fradkov.jpg",
+  "shavelev": "portraits/shavelev.jpg",
+  "bliznyuk": "portraits/bliznyuk.jpg",
+  "markelov": "portraits/markelov.jpg",
+  "ovasapyan": "portraits/ovasapyan.jpg",
+  "dubynin": "portraits/dubynin.jpg",
+  "komlev": "portraits/komlev.jpg",
+  "tolmachev": "portraits/tolmachev.jpg",
+  "shvetsov": "portraits/shvetsov.jpg",
+  "zhidkov": "portraits/zhidkov.jpg",
+  "alutin": "portraits/alutin.jpg",
+  "blokhin": "portraits/blokhin.jpg",
+  "krekoten": "portraits/krekoten.jpg",
+  "denisov": "portraits/denisov.jpg",
+  "timofeev": "portraits/timofeev.jpg",
+  "mikhasenko": "portraits/mikhasenko.jpg",
+  "kochetkov": "portraits/kochetkov.jpg",
+  "kabakov": "portraits/kabakov.jpg",
+  "zvezdochkin": "portraits/zvezdochkin.jpg",
+  "illarionov": "portraits/illarionov.jpg",
+  "kogan": "portraits/kogan.jpg",
+  "smirnova": "portraits/smirnova.jpg",
+  "donets": "portraits/donets.jpg",
+  "polevoy": "portraits/polevoy.jpg",
+  "ufimtsev": "portraits/ufimtsev.jpg",
+  "tsikalyuk": "portraits/tsikalyuk.jpg",
+  "belyakov": "portraits/belyakov.jpg",
+  "zaretsky": "portraits/zaretsky.jpg",
+  "vesterovsky": "portraits/vesterovsky.jpg",
+  "gusakov": "portraits/gusakov.jpg",
+  "chekurova": "portraits/chekurova.jpg",
+  "tabakh": "portraits/tabakh.jpg",
+  "gribanov": "portraits/gribanov.jpg",
+  "tokarev": "portraits/tokarev.jpg",
+  "tikhonova": "portraits/tikhonova.jpg",
+  "shibanov": "portraits/shibanov.jpg"
 };
 const loadedPhotos = new Map();
 let photosReadyCount = 0;
@@ -3221,10 +3557,14 @@ function renderPersonSheet(person) {
     const origin = document.createElement('a');
     origin.href = person.photoCredit.source;
     origin.textContent = person.photoCredit.author;
-    const license = document.createElement('a');
-    license.href = person.photoCredit.license;
-    license.textContent = person.photoCredit.label;
-    credit.append('Фото · ', origin, ' · ', license, ' · кадрировано');
+    credit.append('Источник фото · ', origin);
+    if (person.photoCredit.license) {
+      const license = document.createElement('a');
+      license.href = person.photoCredit.license;
+      license.textContent = person.photoCredit.label;
+      credit.append(' · ', license);
+    }
+    credit.append(' · кадрировано');
     body.append(credit);
   }
 
