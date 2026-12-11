@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hatsonsale.github.io/atlas-russian-finance-2026/sitemap.xml
